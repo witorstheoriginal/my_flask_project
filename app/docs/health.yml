@@ -1,0 +1,11 @@
+tags:
+  - system
+responses:
+  200:
+    description: API is running
+    schema:
+      type: object
+      properties:
+        status:
+          type: string
+          example: ok

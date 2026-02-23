@@ -1,0 +1,29 @@
+tags:
+  - lastfm
+responses:
+  200:
+    description: Computed ranking for tracked artists
+    schema:
+      type: object
+      properties:
+        user:
+          type: string
+          example: Yauthyn
+        missing_to_next:
+          type: object
+          additionalProperties:
+            type: integer
+  500:
+    description: Missing configuration
+    schema:
+      type: object
+      properties:
+        detail:
+          type: string
+  502:
+    description: Upstream Last.fm error
+    schema:
+      type: object
+      properties:
+        detail:
+          type: string
